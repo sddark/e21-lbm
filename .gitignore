@@ -1,0 +1,5 @@
+.DS_Store
+case/capture
+case/*.csv
+case/mean.bin
+case/slice.bin
