@@ -1,12 +1,12 @@
 # 1981 BMW 320i E21 · Lattice Boltzmann
 
+**[Open the interactive 3D viewer](https://sddark.github.io/e21-lbm/)** · Runs in a WebGL 2 browser with no download or installation.
+
 Explore the airflow around a dark green E21 at 30 mph. This Rev 07 simulation uses a D3Q19 lattice Boltzmann solver, a rolling road, rotating wheel boundaries and an estimated intake flow of 10 g/s.
 
 ![Animated Rev 07 LBM view of streamlines over the E21 and blue wake surfaces behind the wheels and trunk](assets/e21.gif)
 
-**[Download the standalone 3D viewer](https://raw.githubusercontent.com/sddark/e21-lbm/main/index.html)** · [Download the entire project](https://github.com/sddark/e21-lbm/archive/refs/heads/main.zip)
-
-Save the first link as `index.html` and open the file in a modern WebGL 2 browser. If the browser shows the source, use **Save Link As** or download the ZIP and open `index.html` after extraction. All geometry, flow fields and recorded slices are embedded. No server or solver installation is required for viewing.
+For offline use, [save the standalone viewer](https://raw.githubusercontent.com/sddark/e21-lbm/main/index.html) as `index.html` or [download the full project](https://github.com/sddark/e21-lbm/archive/refs/heads/main.zip) and open `index.html` after extraction.
 
 ## Explore the wake
 
